@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Projeto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Caio Ferreira Guimarães</h1>
+        <h2>Futuro desenvolvedor web!</h2>
+    </header>
+
+    <main class="conteudo-principal"> 
+        <div class="foto-container">
+            <div class="image-wrapper">
+                <img src="Caio.jpg" alt="Minha foto">
+                <canvas id="visualizador-audio"></canvas>
+            </div>
+            <div class="camada-escura"></div>
+            <div class="contador">0</div>
+        </div>
+        
+        <section>
+            <h3 id="hobbies-titulo">O que eu gosto de fazer?</h3>
+            <ul id="lista-hobbies">
+                <li>Gosto bastante de jogar</li>
+                <li>Curto ouvir umas músicas</li>
+                <li>Gosto também de ver uns vídeos</li>
+            </ul>
+        </section>
+
+        <div class="botao-conteiner">
+            <button class="meu-botao" id="botao-principal">Dá uma clicada aí</button>
+            <button id="botao-musica">Toca aê!</button>
+            <input type="range" id="volume-musica" min="0" max="1" step="0.1" value="1">
+        </div>
+    </main> 
+
+    <audio id="player-musica" src="better-now.mp3" controls loop type="audio/mpeg"></audio>
+    <audio id="yepie-sound" src="yippee.mp3"></audio>
+
+    <footer>
+        <p><span>&copy;</span>Caio Ferreira - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
